@@ -1,5 +1,5 @@
 {
-  "appId": "com.whitescan.app",
+  "appId": "com.whitescan.scan",
   "appName": "Whitescan",
   "webDir": "dist",
   "server": {
